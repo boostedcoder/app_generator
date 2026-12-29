@@ -1,3 +1,5 @@
+# THIS PROJECT IS NOW ARCHIVED AND NO LONGER SUPPORTED
+
 # Python Application using OpenAI API
 
 This Python script uses the OpenAI API to process user input and generate responses. It includes functions to set API keys, take user input, and process that input using a custom model.
